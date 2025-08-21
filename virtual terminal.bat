@@ -1,5 +1,5 @@
 @echo off
-echo which powershell do you want to run on a virtual terminal(cmd\powershell\exit)
+echo which powershell or cmd do you want to run on a virtual terminal(cmd\powershell\exit)
 set /p input=
 if /i %input%==cmd goto hmm
 if /i %input%==powershell goto ok
